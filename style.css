@@ -94,7 +94,7 @@ a {
 .site-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
+  gap: 10px 14px;
   font-size: 14px;
 }
 
@@ -316,4 +316,139 @@ th {
   flex-wrap: wrap;
   gap: 4px 16px;
   margin-bottom: 8px;
+}
+
+/* 報道関係の方へ(press.html) */
+.press h3 {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 20px 0 6px;
+}
+
+.press-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 8px 0 16px;
+}
+
+.press-icon {
+  flex: none;
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  box-shadow: 0 6px 24px rgba(14, 12, 42, 0.18);
+}
+
+.press-name {
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0 0 4px;
+}
+
+.press-line {
+  margin: 0;
+}
+
+.facts th {
+  width: 8em;
+}
+
+.facts td {
+  overflow-wrap: anywhere;
+}
+
+.blurb {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+.blurb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.blurb-head h3 {
+  margin: 0;
+}
+
+.copy-btn {
+  flex: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--primary);
+  background: var(--surface);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.copy-btn[hidden] {
+  display: none;
+}
+
+.blurb p {
+  margin: 8px 0 0;
+}
+
+.evolution {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 8px 0 12px;
+}
+
+.download-all {
+  margin: 16px 0;
+}
+
+.shots {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px 12px;
+}
+
+main .shots {
+  padding-left: 0;
+}
+
+.shots li {
+  text-align: center;
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.icon-dl {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon-dl img {
+  display: block;
+  width: 96px;
+  height: 96px;
+}
+
+.icon-dl p {
+  margin: 0;
 }
